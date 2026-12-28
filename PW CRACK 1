@@ -1,0 +1,23 @@
+
+Analyze the provided Python script (level1.py) to locate the password required to decrypt level1.flag.txt.enc.
+
+
+1
+   Download both level1.py and level1.flag.txt.enc and place them in the same directory so the script can locate the encrypted file without raising a FileNotFoundError.
+
+2
+   Inspect the script using a text editor or terminal:
+   cat level1.py
+
+   you will se a line 
+
+   if user_pw == "<hardcoded_password>":
+
+   Then come to terminal and run 
+
+   python3 level1.py
+
+   Enter that hardcoded_password
+
+   
+   then you will get your flag

@@ -1,0 +1,39 @@
+you had given a cipher text 
+
+we focous on the instruction given in question like 
+
+we had to brute force only suffix  in give text---- academy{"kzwaaqvobpmzcjqkwvprlpujqr"}
+  { (kzwaaqvobpmzcjqkwvprlpujqr)   only this part we have brute force }
+make a python script on Caesar cipher
+
+or use this script ----------
+
+--------------------------------------------------------------------------------
+
+text: str = input("Enter encrypted text: ").strip()
+
+print("\n--- All 25 Shifts ---")
+for shift in range(1, 26):
+  result: str = ""
+  for char in text:
+    if char.islower():
+      result += chr((ord(char) - ord("a") - shift) % 26 + ord("a"))
+    elif char.isupper():
+      result += chr((ord(char) - ord("A") - shift) % 26 + ord("A"))
+    else:
+      result += char
+  print(f"Shift -{shift:2}: {result}")
+
+
+
+
+  -----------------------------------------------------------------------------------------
+
+brute force that part 
+select the readable part of string from 1 to 25 shifts 
+
+  combine with prefix academy like shown here---
+  academy{" paste here"}
+  copy it and paste the flag.....
+
+  
